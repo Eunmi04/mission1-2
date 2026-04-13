@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  background-color: #ffffff;
+  color: #2f2f2f;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+p,
+h1,
+h2,
+h3,
+ul {
+  margin: 0;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 32px;
+}
+
+.intro-layout {
+  width: 100%;
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  padding: 24px;
+  background-color: #e5e7eb;
+  border-radius: 24px;
+}
+
+.summary-card,
+.detail-card {
+  background-color: #f8f8f8;
+  border-radius: 14px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+.summary-card {
+  width: 240px;
+  padding: 16px;
+}
+
+.summary-card__image {
+  width: 180px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  margin-bottom: 18px;
+}
+
+.summary-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.summary-card__name {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.summary-card__role {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.summary-card__description {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: #444;
+}
+
+.detail-card {
+  padding: 32px;
+}
+
+.detail-card__header {
+  margin-bottom: 20px;
+}
+
+.detail-card__name {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.detail-card__role {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #2563eb;
+  margin-bottom: 4px;
+}
+
+.detail-card__track {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.detail-card__section {
+  margin-top: 30px;
+}
+
+.detail-card__title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.detail-card__text {
+  font-size: 0.9rem;
+  line-height: 1.8;
+  color: #444;
+}
+
+.detail-list {
+  padding-left: 18px;
+}
+
+.detail-list__item {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: #444;
+}
+
+@media (max-width: 768px) {
+  .intro-layout {
+    gap: 24px;
+    padding: 16px;
+  }
+
+  .summary-card {
+    width: 100%;
+  }
+
+  .summary-card__image {
+    width: 100%;
+    max-width: 180px;
+  }
+}

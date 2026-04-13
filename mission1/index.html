@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>자기소개 페이지</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="intro-layout" aria-label="자기소개 카드 레이아웃">
+        <article class="summary-card">
+          <img
+            class="summary-card__image"
+            src="./profile.jpg"
+            alt="정은미 프로필 사진"
+          />
+          <div class="summary-card__content">
+            <h1 class="summary-card__name">정은미</h1>
+            <p class="summary-card__role">Frontend</p>
+            <p class="summary-card__description">
+              열심히 배우는 프론트엔드 개발자입니다!
+            </p>
+          </div>
+        </article>
+
+        <article class="detail-card">
+          <header class="detail-card__header">
+            <h2 class="detail-card__name">정은미</h2>
+            <p class="detail-card__role">Frontend</p>
+            <p class="detail-card__track">멋쟁이 사자처럼 14기</p>
+          </header>
+
+          <section class="detail-card__section" aria-labelledby="about-title">
+            <h3 id="about-title" class="detail-card__title">자기소개</h3>
+            <p class="detail-card__text">
+              멋쟁이 사자처럼 14기, 정보보호학과 23학번 정은미입니다!
+            </p>
+          </section>
+
+          <section class="detail-card__section" aria-labelledby="contact-title">
+            <h3 id="contact-title" class="detail-card__title">연락처</h3>
+            <ul class="detail-list">
+              <li class="detail-list__item">Email: eunmi04119@gmail.com</li>
+              <li class="detail-list__item">School: 중부대학교 정보보호학과</li>
+            </ul>
+          </section>
+
+          <section class="detail-card__section" aria-labelledby="skill-title">
+            <h3 id="skill-title" class="detail-card__title">관심 기술</h3>
+            <ul class="detail-list">
+              <li class="detail-list__item">HTML / CSS</li>
+              <li class="detail-list__item">JavaScript</li>
+              <li class="detail-list__item">React</li>
+            </ul>
+          </section>
+
+          <section class="detail-card__section" aria-labelledby="message-title">
+            <h3 id="message-title" class="detail-card__title">한 마디</h3>
+            <p class="detail-card__text">
+              멋사 활동을 통해 많은 것을 배우고 발전하는 개발자가 되고 싶습니다.
+            </p>
+          </section>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>
